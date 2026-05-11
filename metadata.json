@@ -1,0 +1,9 @@
+{
+  "name": "TeleMed - Premium Healthcare",
+  "description": "A comprehensive telemedicine platform for virtual consultations, booking appointments, and managing health records with an integrated AI health assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
